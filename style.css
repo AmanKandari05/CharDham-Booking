@@ -6,7 +6,7 @@
 
 body { 
   font-family: 'Poppins', 'Segoe UI', sans-serif; 
-  background-image: url('images/char-dham-min-1.jpg'); 
+  background-image: url('char-dham-min-1.jpg'); 
   background-size: cover; 
   background-position: center; 
   background-repeat: no-repeat; 
@@ -221,3 +221,4 @@ button:hover {
     right: 5px;
   }
 }
+
