@@ -1,0 +1,223 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body { 
+  font-family: 'Poppins', 'Segoe UI', sans-serif; 
+  background-image: url('images/char-dham-min-1.jpg'); 
+  background-size: cover; 
+  background-position: center; 
+  background-repeat: no-repeat; 
+  background-attachment: fixed; 
+  color: #fff; 
+  min-height: 100vh;
+  display: flex; 
+  justify-content: center; 
+  align-items: flex-start; 
+  padding: 20px;
+} 
+
+.container { 
+  background: rgba(0, 0, 0, 0.7); 
+  padding: 30px; 
+  margin-top: 40px; 
+  border-radius: 12px; 
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4); 
+  width: 95%; 
+  max-width: 500px; 
+  transition: transform 0.2s ease-in-out;
+}
+
+.container:hover {
+  transform: translateY(-3px);
+}
+
+h2 { 
+  text-align: center; 
+  margin-bottom: 20px; 
+  color: #ffffff; 
+  letter-spacing: 1px;
+} 
+h2:hover{
+    color: #e8da0f;
+}
+
+form label { 
+  margin-top: 12px; 
+  display: block; 
+  font-weight: 600; 
+} 
+
+input, select { 
+  width: 100%; 
+  padding: 12px; 
+  margin-top: 6px; 
+  border: none;
+  border-radius: 6px; 
+  font-size: 15px; 
+  background-color: rgba(255, 255, 255, 0.9); 
+  color: #000; 
+  margin-bottom: 15px; 
+  transition: box-shadow 0.2s ease;
+} 
+
+input:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px #3498db;
+}
+
+button { 
+  width: 100%; 
+  margin-top: 15px; 
+  background: linear-gradient(135deg, #007bff, #0056b3);
+  color: white; 
+  padding: 12px; 
+  font-size: 16px; 
+  border: none; 
+  border-radius: 6px; 
+  cursor: pointer; 
+  transition: all 0.3s ease;
+} 
+
+button:hover { 
+  background: linear-gradient(135deg, #0056b3, #003d80);
+  transform: translateY(-2px);
+} 
+
+.booking-card button {
+  width: auto;
+  padding: 8px 14px;
+  margin: 8px 6px 0 0;
+  font-size: 14px;
+  border-radius: 5px;
+}
+
+.downloadTicketBtn {
+  background: #27ae60;
+}
+.downloadTicketBtn:hover {
+  background: #1e8449;
+}
+.cancelBookingBtn {
+  background: #e74c3c;
+}
+.cancelBookingBtn:hover {
+  background: #c0392b;
+}
+
+#confirmation { 
+  background: #d4edda; 
+  color: #155724; 
+  margin-top: 20px; 
+  padding: 15px; 
+  border-radius: 6px; 
+  text-align: center; 
+  font-weight: 600;
+  animation: fadeIn 0.5s ease-in-out;
+} 
+
+.hidden { 
+  display: none; 
+} 
+
+.nav-link { 
+  display: block; 
+  text-align: center; 
+  margin-top: 20px; 
+  color: #fefeff; 
+  font-weight: 700; 
+  transition: color 0.3s ease;
+} 
+
+.nav-link:hover { 
+  color: #ffd700; 
+  text-decoration: underline; 
+} 
+
+#bookingList {
+  margin-top: 25px;
+}
+
+.booking-card {
+  position: relative;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-left: 6px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.booking-card:hover {
+  transform: scale(1.02);
+  background: rgba(255, 255, 255, 0.15);
+}   
+
+.booking-card[data-dham="Yamunotri"] { border-left: 6px solid #f39c12; }
+.booking-card[data-dham="Gangotri"] { border-left: 6px solid #3498db; }
+.booking-card[data-dham="Kedarnath"] { border-left: 6px solid #2ecc71; }
+.booking-card[data-dham="Badrinath"] { border-left: 6px solid #e74c3c; }
+.booking-card[data-dham="All Four"] { border-left: 6px solid #9b59b6; }
+
+.booking-card[data-dham="Yamunotri"]::before,
+.booking-card[data-dham="Gangotri"]::before,
+.booking-card[data-dham="Kedarnath"]::before,
+.booking-card[data-dham="Badrinath"]::before,
+.booking-card[data-dham="All Four"]::before {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  font-size: 20px;
+}
+
+.booking-card[data-dham="Yamunotri"]::before { content: "🌸"; color: #f39c12; }
+.booking-card[data-dham="Gangotri"]::before { content: "💧"; color: #3498db; }
+.booking-card[data-dham="Kedarnath"]::before { content: "⛰️"; color: #2ecc71; }
+.booking-card[data-dham="Badrinath"]::before { content: "🛕"; color: #e74c3c; }
+.booking-card[data-dham="All Four"]::before { content: "✨"; color: #9b59b6; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ✅ Responsive changes for mobile screens */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+    align-items: stretch;
+  }
+
+  .container {
+    width: 100%;
+    margin-top: 20px;
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 20px;
+  }
+
+  input, select, button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .booking-card {
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .booking-card button {
+    width: 100%;
+    margin: 6px 0;
+    font-size: 13px;
+  }
+
+  .booking-card[data-dham]::before {
+    font-size: 18px;
+    top: 5px;
+    right: 5px;
+  }
+}
